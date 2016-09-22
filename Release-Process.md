@@ -1,7 +1,7 @@
 # Check list for new release:
 
 1. Bump the version in setup.py
-2. Update CHANGES.md (also include the overall changes diff url.
+2. Update CHANGES.md (also include the overall changes diff url).
 3. Tag
 4. Push to github
 5. Create release on github
