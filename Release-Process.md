@@ -1,6 +1,6 @@
 # Check list for new release:
 
-1. Bump the version in setup.py
+1. Bump the version in `axelrod/version.py`
 2. Update CHANGES.md (also include the overall changes diff url).
 3. Tag
 4. Push to github
