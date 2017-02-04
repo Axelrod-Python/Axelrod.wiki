@@ -42,4 +42,4 @@ Desirable prerequisite: Python, git, resftul API frameworks: Django rest framewo
 
 Level: Advanced
 
-Mentors: @drvinceknight, ?
+Mentors: @drvinceknight, @meatballs
