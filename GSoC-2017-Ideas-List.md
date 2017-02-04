@@ -32,14 +32,24 @@ Level: Beginner-moderate
 
 Mentors: @drvinceknight, ?
 
-# Restful API
+# RESTful API
 
-An ongoing project involves the writing of a restful API that would allow for the use of the Axelrod library without Python. There has been some work already undertaken on this https://github.com/Axelrod-Python/axelrod-api
+An ongoing project involves the writing of a RESTful API that would allow for the use of the Axelrod library without Python. There has been some work already undertaken on this https://github.com/Axelrod-Python/axelrod-api
 
 This project would involve making the relevant enhancements to the Axelrod library itself, writing of the API and relevant tests.
 
-Desirable prerequisite: Python, git, resftul API frameworks: Django rest framework ideally.
+Desirable prerequisite: Python, git, RESTtul API frameworks: Django Rest Framework ideally.
 
 Level: Advanced
 
 Mentors: @drvinceknight, @meatballs
+
+# GUI
+
+The development of a graphical user interface to allow use of the library via the RESTful API.
+
+Desirable prerequisite: Python, git, RESTtul API frameworks: Django Rest Framework ideally, UI Frameworks
+
+Level: Advanced
+
+Mentors: @meatballs, ?
