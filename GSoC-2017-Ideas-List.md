@@ -51,4 +51,4 @@ The project contains a subproject to use the Axelrod library to train machine-le
 
 The Axelrod library also includes some techniques for fingerprinting or otherwise visualizing a strategy's behavior, and there are a number of machine learning / data science related opportunities for extending and exploiting the library's capabilities.
 
-Mentors: @marcharper
+Mentors: @marcharper, @drvinceknight
