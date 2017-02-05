@@ -10,18 +10,6 @@ Desirable prerequisite: Python, git.
 
 Mentors: @drvinceknight, @marcharper
 
-# Parallel processing on Windows
-
-The Axelrod library includes the ability for parallel processing of plays of matches. This is particularly useful for large tournaments. Due to technical restrictions this is not currently supported on Windows. This Google Summer of Code project would implement parallel processing on Windows. More information is available at #718
-
-Further avenues for this project idea would be further support and testing on Windows, and expanding the tournament core to run in a map-reduce fashion on many machines with e.g. Spark.
-
-Desirable prerequisite: Python, git, Windows.
-
-Level: All
-
-Mentors: @drvinceknight, ?
-
 # Code/test refactoring
 
 There are a number of tests, for strategies in particular that can be refactored since a re-write of the testing suite. In particular this would require re-writing test matches between strategies that currently make impossible assumptions about a match history: a match history that could not actually happen between the two suggested players. This Google Summer of Code project would involve refactoring some of the tests to make use of the [`responses_test`](http://axelrod.readthedocs.io/en/latest/tutorials/contributing/strategy/writing_test_for_the_new_strategy.html) method.
