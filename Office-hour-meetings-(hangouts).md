@@ -2,7 +2,7 @@
 
 We are going to try and have regular open virtual meetings to discuss things. All are welcome to these and anyone can add potential talking points to this wiki page.
 
-## 2017-05-2017
+## 2017-05-10
 
 **Time**: 15:00 GMT
 
