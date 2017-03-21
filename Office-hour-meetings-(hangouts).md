@@ -14,5 +14,5 @@ Talking points:
 1. State of the library;
 2. Discussion of open issues;
 3. Priority areas
-
+4. Ask the Core Team
 ---
